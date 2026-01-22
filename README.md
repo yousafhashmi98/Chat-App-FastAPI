@@ -29,7 +29,7 @@ A minimalist real-time chat application built with FastAPI and PostgreSQL. Users
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
+git clone git@github.com:yousafhashmi98/Chat-App-FastAPI.git
 cd Chat-App-FastAPI
 ```
 
