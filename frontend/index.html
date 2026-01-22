@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat App</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div id="app">
+        <div id="room-selector" class="screen">
+            <div class="container">
+                <h1>Chat App</h1>
+                <div class="form-group">
+                    <input 
+                        type="text" 
+                        id="username-input" 
+                        placeholder="Enter your name"
+                        maxlength="255"
+                    >
+                </div>
+                <div class="form-group">
+                    <input 
+                        type="text" 
+                        id="room-input" 
+                        placeholder="Enter or create room name"
+                        maxlength="255"
+                    >
+                </div>
+                <button id="join-btn" class="btn btn-primary">Join Room</button>
+                
+                <div id="existing-rooms" class="existing-rooms">
+                    <h3>Available Rooms</h3>
+                    <div id="rooms-list" class="rooms-list"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="chat-screen" class="screen hidden">
+            <div class="chat-container">
+                <div class="chat-header">
+                    <div>
+                        <h2 id="room-name-display"></h2>
+                        <small id="active-users-count">0 users</small>
+                    </div>
+                    <button id="leave-btn" class="btn btn-secondary">Leave</button>
+                </div>
+
+                <div id="messages-container" class="messages-container"></div>
+
+                <div class="chat-input-area">
+                    <input 
+                        type="text" 
+                        id="message-input" 
+                        placeholder="Type your message..."
+                        maxlength="10000"
+                    >
+                    <button id="send-btn" class="btn btn-primary">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/chat.js"></script>
+</body>
+</html>
